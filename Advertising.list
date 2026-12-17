@@ -357,6 +357,13 @@ DOMAIN,ads.yahoo.de
 #YouTube 去底部广告
 DOMAIN-SUFFIX, ehg-youtube.hitbox.com
 
+host-suffix, bds.snssdk.com, reject
+
+host-suffix, p4p.1688.com, reject
+host-suffix, atanx.alicdn.com, reject
+host-suffix, aecpm.alicdn.com, reject
+
+
 # (Z)
 # > Zhihu
 USER-AGENT,AVOS*
