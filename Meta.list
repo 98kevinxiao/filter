@@ -1,0 +1,50 @@
+# Meta 全家桶分流（圈X原生语法）
+# 策略统一用内置 proxy（当前选中的代理），不需要 force-policy，也不需要 opt-parser
+# 用法：把下面规则粘贴到配置文件的 [filter_local] 段
+# 不想要 Muse 走代理的话，删掉最后 Muse AI 一段
+
+# > Facebook
+host-suffix, facebook.com, proxy
+host-suffix, fbcdn.net, proxy
+host-suffix, fb.com, proxy
+host-suffix, fb.me, proxy
+host-suffix, fb.watch, proxy
+host-suffix, fbsbx.com, proxy
+host-suffix, facebookmail.com, proxy
+host-suffix, accountkit.com, proxy
+host-suffix, fbcdn-a.akamaihd.net, proxy
+
+# > Instagram / Threads / Edits
+host-suffix, instagram.com, proxy
+host-suffix, cdninstagram.com, proxy
+host-suffix, igcdn.com, proxy
+host-suffix, threads.com, proxy
+host-suffix, threads.net, proxy
+host-suffix, ig.me, proxy
+
+# > Messenger
+host-suffix, messenger.com, proxy
+host-suffix, m.me, proxy
+
+# > WhatsApp
+host-suffix, whatsapp.com, proxy
+host-suffix, whatsapp.net, proxy
+host-suffix, whatsapp.biz, proxy
+host-suffix, wa.me, proxy
+
+# > Meta / Meta AI / Horizon / Quest / Ray-Ban
+host-suffix, meta.com, proxy
+host-suffix, meta.ai, proxy
+host-suffix, atmeta.com, proxy
+host-suffix, metaquest.com, proxy
+host-suffix, oculus.com, proxy
+host-suffix, oculuscdn.com, proxy
+host-suffix, workplace.com, proxy
+host-suffix, llama.com, proxy
+host-suffix, metaaivm.com, proxy
+
+# > Muse AI
+host-suffix, muse.ai, proxy
+host, production.museai.com, proxy
+host, meta-ohttp-config-prod.fastly-edge.com, proxy
+host, meta-ohttp-relay-prod.fastly-edge.com, proxy
